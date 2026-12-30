@@ -6,7 +6,7 @@ I'm Arslan Raza, a Shopify developer from <b>Lahore, Pakistan</b>, working UK an
 
 <h3>What I'm building</h3>
 
-**[Hide shipping and payment](https://hide-shipping-and-payment.arslanraza.workers.dev/)** is my own Shopify app, now in its final stages. Merchants set rules for which shipping and payment methods each customer sees at checkout, so they can:
+**[Hide shipping and payment](https://hide-shipping-and-payment.arslanraza.workers.dev/)** is a Shopify app I built for HeapByte, now in its final stages. Merchants set rules for which shipping and payment methods each customer sees at checkout, so they can:
 
 - stop cash on delivery on orders that are too large or too far away
 - keep express shipping away from areas the carrier can't reach in time
